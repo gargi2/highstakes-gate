@@ -1,6 +1,6 @@
 # highstakes-gate
+Detection Is Not Action: The Detectability Boundary of Pre-training Data-Readiness Gating
 
-Pre-training **data-readiness gating** for high-stakes AI systems.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24204022.svg)](https://doi.org/10.5281/zenodo.24204022)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
